@@ -1,0 +1,6 @@
+node_modules/
+dist/
+cookies.json
+credentials.json
+data/
+*.log

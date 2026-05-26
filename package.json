@@ -1,0 +1,19 @@
+{
+  "name": "xiaohongshu-crawler",
+  "version": "1.0.0",
+  "description": "샤오홍슈 키워드 크롤러",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "login": "ts-node src/index.ts --login"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0",
+    "google-auth-library": "^9.0.0",
+    "googleapis": "^140.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
